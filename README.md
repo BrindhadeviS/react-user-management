@@ -22,10 +22,9 @@ A responsive User Management System built with React JS, React Router, Tailwind 
 * JavaScript (ES6+)
 
 ## 📸 Screenshots
-## 📸 Screenshots
 
 ### All Users Page
-![All Users](./screenshots/all-users.png)
+![All Users](./screenshots/all-user.png)
 
 ### Add User Page
 ![Add User](./screenshots/add-user.png)
